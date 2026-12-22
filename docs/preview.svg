@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="462" viewBox="0 0 1040 462" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">How the kiosk handles five synthetic verification attempts</title>
+<desc id="desc">Five calls to the local decision function with synthetic signals. A match with all checks passed allows access. An identity timeout requests a challenge. Offline mode requests staff verification.</desc>
+<rect x="0" y="0" width="1040" height="462" rx="14" fill="#F1F6FA"/>
+<text x="35" y="40" fill="#00745D" font-size="16" font-weight="700" text-anchor="start" letter-spacing="1.7">SECURE ENTRY    /    POLICY DEMO</text>
+<text x="34" y="83" fill="#162E49" font-size="34" font-weight="700" text-anchor="start" letter-spacing="0">What does the kiosk show?</text>
+<text x="36" y="114" fill="#475D73" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Five offline test cases using synthetic inputs. Each row changes one condition from the first case.</text>
+<rect x="33" y="139" width="974" height="40" rx="6" fill="#162E49"/>
+<text x="51" y="166" fill="#FFFFFF" font-size="17" font-weight="700" text-anchor="start" letter-spacing="0">Test case</text>
+<text x="353" y="166" fill="#FFFFFF" font-size="17" font-weight="700" text-anchor="start" letter-spacing="0">Decision or next step</text>
+<text x="630" y="166" fill="#FFFFFF" font-size="17" font-weight="700" text-anchor="start" letter-spacing="0">Message on screen</text>
+<rect x="33" y="179" width="974" height="52" rx="5" fill="#FFFFFF"/>
+<text x="51" y="211" fill="#162E49" font-size="19" font-weight="600" text-anchor="start" letter-spacing="0">All checks pass</text>
+<circle cx="366" cy="204" r="12" fill="#00745D"/>
+<path d="M360 204l4 4 8 -9" fill="none" stroke="#FFFFFF" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.4"/>
+<text x="390" y="211" fill="#00745D" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">Allow</text>
+<text x="630" y="211" fill="#162E49" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Welcome.</text>
+<text x="51" y="265" fill="#162E49" font-size="19" font-weight="600" text-anchor="start" letter-spacing="0">Identity mismatch</text>
+<circle cx="366" cy="258" r="12" fill="#AD3546"/>
+<path d="M361 253l10 10m0 -10l-10 10" fill="none" stroke="#FFFFFF" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.4"/>
+<text x="390" y="265" fill="#AD3546" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">Deny</text>
+<text x="630" y="265" fill="#162E49" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Entry denied.</text>
+<rect x="33" y="287" width="974" height="52" rx="5" fill="#FFFFFF"/>
+<text x="51" y="319" fill="#162E49" font-size="19" font-weight="600" text-anchor="start" letter-spacing="0">Identity timed out</text>
+<circle cx="366" cy="312" r="12" fill="#875400"/>
+<path d="M366 306v7" fill="none" stroke="#FFFFFF" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.4"/>
+<circle cx="366" cy="317" r="1.4" fill="#FFFFFF"/>
+<text x="390" y="319" fill="#875400" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">Challenge</text>
+<text x="630" y="319" fill="#162E49" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">One more quick check, please.</text>
+<text x="51" y="373" fill="#162E49" font-size="19" font-weight="600" text-anchor="start" letter-spacing="0">Outside access hours</text>
+<circle cx="366" cy="366" r="12" fill="#AD3546"/>
+<path d="M361 361l10 10m0 -10l-10 10" fill="none" stroke="#FFFFFF" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.4"/>
+<text x="390" y="373" fill="#AD3546" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">Deny</text>
+<text x="630" y="373" fill="#162E49" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Entry not permitted at this time.</text>
+<rect x="33" y="395" width="974" height="52" rx="5" fill="#FFFFFF"/>
+<text x="51" y="427" fill="#162E49" font-size="19" font-weight="600" text-anchor="start" letter-spacing="0">Kiosk offline</text>
+<circle cx="366" cy="420" r="12" fill="#875400"/>
+<path d="M366 414v7" fill="none" stroke="#FFFFFF" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.4"/>
+<circle cx="366" cy="425" r="1.4" fill="#FFFFFF"/>
+<text x="390" y="427" fill="#875400" font-size="19" font-weight="700" text-anchor="start" letter-spacing="0">Staff check</text>
+<text x="630" y="427" fill="#162E49" font-size="18" font-weight="400" text-anchor="start" letter-spacing="0">Kiosk offline. Staff will verify your ID.</text>
+</svg>

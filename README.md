@@ -4,6 +4,23 @@ A collaborative HID hackathon prototype combining local face anti-spoofing,
 AWS Rekognition 1:1 identity matching, action challenges, access schedules and
 offline staff review. One browser interface and one Python service run the flow.
 
+[![Five simulated kiosk decisions covering a match, mismatch, timeout, schedule denial and offline staff review.](docs/preview.svg)](docs/preview.svg)
+
+[View the mock offline kiosk](docs/kiosk-offline.jpg) · [Decision tests](api/tests/test_decision.py) · [Demo guide](docs/DEMO.md)
+
+<details>
+<summary>Try the offline decision with Python 3.11, without a camera or AWS</summary>
+
+Run this from the repository root.
+
+```sh
+python -c "from api.decide import decide, message_for; print(message_for(*decide({'mode': 'OFFLINE'})[1:]))"
+```
+
+Expected response is `Kiosk offline. Staff will verify your ID.`
+
+</details>
+
 **Research/demo prototype, not production access control.** The first-pass target
 is two seconds; human step-up challenges are timed separately. High passive scores
 alone never authorize access in the integrated kiosk.
